@@ -1,4 +1,4 @@
-Welcome to the Taiizor.Essentialswiki!
+Welcome to the Taiizor.Essentials wiki!
 
 Use the panel on the right to navigate trough our pages. Feel free to improve or add new ones!
 
